@@ -1,0 +1,45 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="auth-wrapper">
+    <div class="auth-card">
+        <h2 class="brand">Recipe..</h2>
+        <h1 class="auth-title">Let’s Get you set up !</h1>
+        <p class="auth-subtitle">Create a new account to access all features</p>
+        <hr class="auth-divider" />
+
+        <form asp-action="Register" asp-controller="Account" method="post" novalidate>
+            <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+
+            <div class="form-group">
+                <label asp-for="Name"></label>
+                <input asp-for="Name" class="form-input" placeholder="Your Name Here" autocomplete="name" />
+                <span asp-validation-for="Name" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Email"></label>
+                <input asp-for="Email" class="form-input" placeholder="Your Email Here" autocomplete="email" />
+                <span asp-validation-for="Email" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Password"></label>
+                <input asp-for="Password" class="form-input" placeholder="Your New Password Here" autocomplete="new-password" />
+                <span asp-validation-for="Password" class="field-error"></span>
+            </div>
+
+            <div class="form-check">
+                <input asp-for="AgreeToTerms" type="checkbox" />
+                <label asp-for="AgreeToTerms">I agree to terms &amp; conditions</label>
+                <span asp-validation-for="AgreeToTerms" class="field-error block"></span>
+            </div>
+
+            <button type="submit" class="btn-primary">Register Account</button>
+        </form>
+
+        <p class="bottom-text small">Already have an account? <a asp-action="Login">Log in here</a></p>
+    </div>
+</div>

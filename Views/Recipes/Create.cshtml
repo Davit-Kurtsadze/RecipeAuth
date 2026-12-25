@@ -1,0 +1,11 @@
+@model RecipeFormViewModel
+@{
+    ViewData["Title"] = "Add Menu";
+    ViewData["FormAction"] = "Create";
+    ViewData["SubmitText"] = "Add Recipe";
+}
+
+<h1 class="page-heading center yellow">Add Menu</h1>
+<hr class="rule" />
+
+<partial name="_RecipeForm" model="Model" />

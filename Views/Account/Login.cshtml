@@ -1,0 +1,40 @@
+@model LoginViewModel
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="auth-wrapper">
+    <div class="auth-card">
+        <h2 class="brand">Recipe..</h2>
+        <h1 class="auth-title">Let’s Get Started !</h1>
+        <p class="auth-subtitle">Log into your existing account</p>
+        <hr class="auth-divider" />
+
+        <form asp-action="Login" asp-controller="Account" method="post" novalidate>
+            <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+
+            <div class="form-group">
+                <label asp-for="Email"></label>
+                <input asp-for="Email" class="form-input" placeholder="Your Email Here" autocomplete="email" />
+                <span asp-validation-for="Email" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Password"></label>
+                <input asp-for="Password" class="form-input" placeholder="Your Password Here" autocomplete="current-password" />
+                <span asp-validation-for="Password" class="field-error"></span>
+            </div>
+
+            <div class="form-check">
+                <input asp-for="AgreeToTerms" type="checkbox" />
+                <label asp-for="AgreeToTerms">I agree to terms &amp; conditions</label>
+                <span asp-validation-for="AgreeToTerms" class="field-error block"></span>
+            </div>
+
+            <button type="submit" class="btn-primary">Login</button>
+        </form>
+
+        <p class="small-text">Forgot your password? <a href="#">Click here</a></p>
+        <p class="bottom-text">Don't have an account? <a asp-action="Register">Sign up</a></p>
+    </div>
+</div>

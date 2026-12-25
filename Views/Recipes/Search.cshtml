@@ -1,0 +1,19 @@
+@model SearchViewModel
+@{
+    ViewData["Title"] = "Search Menu";
+}
+
+<h1 class="page-heading center yellow">Search Menu</h1>
+<hr class="rule" />
+
+<form asp-controller="Recipes" asp-action="Search" method="get" class="search-form">
+    <input type="search" name="q" value="@Model.Q" class="form-input" placeholder="Search by recipe name, ingredient or author" maxlength="100" />
+    <button type="submit" class="btn-yellow">Search</button>
+</form>
+
+@if (!string.IsNullOrWhiteSpace(Model.Q))
+{
+    <p class="search-info">@Model.Results.TotalCount result(s) for “@Model.Q”</p>
+}
+
+<partial name="_RecipeList" model="Model.Results" />

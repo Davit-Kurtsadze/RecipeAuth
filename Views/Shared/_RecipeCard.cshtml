@@ -1,0 +1,56 @@
+@model RecipeCardViewModel
+@{
+    var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}";
+    var showManage = ViewData["ShowManage"] is true && Model.IsOwner;
+}
+
+<article class="recipe-card">
+    <a asp-controller="Recipes" asp-action="Details" asp-route-id="@Model.Id" class="recipe-card__image">
+        @if (!string.IsNullOrEmpty(Model.ImagePath))
+        {
+            <img src="@Model.ImagePath" alt="@Model.Title" loading="lazy" />
+        }
+        else
+        {
+            <div class="photo-placeholder">Photo</div>
+        }
+    </a>
+
+    <div class="recipe-card__body">
+        <h3 class="recipe-card__title">
+            <a asp-controller="Recipes" asp-action="Details" asp-route-id="@Model.Id">@Model.Title</a>
+            <span class="made-by">Made By @Model.AuthorName</span>
+        </h3>
+
+        <p class="recipe-card__ingredients"><span class="label">Ingredients:</span> @TextHelper.Truncate(Model.Ingredients, 110)</p>
+        <p class="recipe-card__desc">@TextHelper.Truncate(Model.Description, 150)</p>
+
+        <div class="recipe-card__actions">
+            <form asp-controller="Recipes" asp-action="ToggleLike" asp-route-id="@Model.Id" method="post" class="inline-form">
+                <input type="hidden" name="returnUrl" value="@returnUrl" />
+                <button type="submit" class="action-btn @(Model.LikedByMe ? "is-active" : "")">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.8a4.3 4.3 0 0 1 7.5 2.7c0 5.4-7.5 10-7.5 10z" /></svg>
+                    Like Recipe <span class="count">(@Model.LikeCount)</span>
+                </button>
+            </form>
+
+            <form asp-controller="Recipes" asp-action="ToggleBookmark" asp-route-id="@Model.Id" method="post" class="inline-form">
+                <input type="hidden" name="returnUrl" value="@returnUrl" />
+                <button type="submit" class="action-btn @(Model.BookmarkedByMe ? "is-active" : "")">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16.5L12 16.7l-5.5 3.8z" /></svg>
+                    Bookmark Recipe
+                </button>
+            </form>
+
+            @if (showManage)
+            {
+                <a asp-controller="Recipes" asp-action="Edit" asp-route-id="@Model.Id" class="action-btn manage">Edit</a>
+
+                <form asp-controller="Recipes" asp-action="Delete" asp-route-id="@Model.Id" method="post" class="inline-form"
+                      onsubmit="return confirm('Delete this recipe?');">
+                    <button type="submit" class="action-btn manage danger">Delete</button>
+                </form>
+            }
+        </div>
+    </div>
+</article>

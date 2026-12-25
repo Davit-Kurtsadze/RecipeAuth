@@ -1,0 +1,16 @@
+@model MyRecipesViewModel
+@{
+    ViewData["Title"] = "Your Recipes";
+    ViewData["ShowManage"] = Model.Tab == "mine";
+}
+
+<h1 class="page-heading center yellow">Your Recipes</h1>
+<hr class="rule" />
+
+<nav class="tabs">
+    <a asp-action="MyRecipes" asp-route-tab="mine" class="@(Model.Tab == "mine" ? "active" : "")">My Recipes</a>
+    <a asp-action="MyRecipes" asp-route-tab="liked" class="@(Model.Tab == "liked" ? "active" : "")">Liked</a>
+    <a asp-action="MyRecipes" asp-route-tab="bookmarked" class="@(Model.Tab == "bookmarked" ? "active" : "")">Bookmarked</a>
+</nav>
+
+<partial name="_RecipeList" model="Model.Results" />

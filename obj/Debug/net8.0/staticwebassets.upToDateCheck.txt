@@ -1,0 +1,6 @@
+wwwroot\css\app.css
+wwwroot\css\site.css
+wwwroot\images\recipes\garden-salad.jpg
+wwwroot\images\recipes\lentil-avocado-salad.jpg
+wwwroot\images\recipes\quinoa-bowl.jpg
+wwwroot\uploads\.gitkeep

@@ -1,0 +1,41 @@
+@using Microsoft.AspNetCore.WebUtilities
+@model PagedResult<RecipeCardViewModel>
+
+@functions {
+    string PageUrl(int page)
+    {
+        var values = Context.Request.Query
+            .Where(kv => !string.Equals(kv.Key, "page", StringComparison.OrdinalIgnoreCase))
+            .ToDictionary(kv => kv.Key, kv => (string?)kv.Value.ToString());
+
+        values["page"] = page.ToString();
+
+        return QueryHelpers.AddQueryString(Context.Request.Path.Value ?? "/", values);
+    }
+}
+
+@if (Model.Items.Count == 0)
+{
+    <p class="empty-state">No recipes found.</p>
+}
+else
+{
+    <div class="recipe-list">
+        @foreach (var recipe in Model.Items)
+        {
+            <partial name="_RecipeCard" model="recipe" />
+        }
+    </div>
+
+    <nav class="pager" aria-label="Pagination">
+        @if (Model.Page > 1)
+        {
+            <a href="@PageUrl(Model.Page - 1)" aria-label="Previous page">&lsaquo;</a>
+        }
+        <span>Page @Model.Page of @Model.TotalPages</span>
+        @if (Model.Page < Model.TotalPages)
+        {
+            <a href="@PageUrl(Model.Page + 1)" aria-label="Next page">&rsaquo;</a>
+        }
+    </nav>
+}

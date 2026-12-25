@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Recipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/app.css" asp-append-version="true" />
+</head>
+<body class="app">
+    <header class="site-header">
+        <div class="site-header__inner">
+            <nav class="site-nav">
+                <a asp-controller="Home" asp-action="Index">Home</a>
+                <a asp-controller="Recipes" asp-action="Create">Add Menu</a>
+                <a asp-controller="Recipes" asp-action="Search">Search Menu</a>
+            </nav>
+
+            <div class="user-box">
+                <svg class="icon icon-user" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+                    <circle cx="12" cy="9.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M5.5 19c1.2-3 3.7-4.5 6.5-4.5s5.3 1.5 6.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+                <div>
+                    <div class="user-name">@User.Identity?.Name</div>
+                    <form asp-controller="Account" asp-action="Logout" method="post" class="inline-form">
+                        <button type="submit" class="link-button">Logout</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="footer-brand">Recipe..</div>
+            <div class="footer-tagline">Healthy recipes for every day</div>
+            <div class="footer-bottom">
+                <nav class="footer-nav">
+                    <a asp-controller="Home" asp-action="Index">Home</a>
+                    <a asp-controller="Recipes" asp-action="Create">Add Menu</a>
+                    <a asp-controller="Recipes" asp-action="Search">Search Menu</a>
+                    <a asp-controller="Recipes" asp-action="MyRecipes">Your Recipes</a>
+                </nav>
+                <span class="footer-social">&copy; @DateTime.Now.Year Recipe..</span>
+            </div>
+        </div>
+    </footer>
+
+    <partial name="_Scripts" />
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

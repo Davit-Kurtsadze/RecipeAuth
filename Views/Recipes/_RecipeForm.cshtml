@@ -1,0 +1,55 @@
+@model RecipeFormViewModel
+@{
+    var formAction = (string)ViewData["FormAction"]!;
+    var submitText = (string)ViewData["SubmitText"]!;
+}
+
+<form asp-controller="Recipes" asp-action="@formAction" method="post" enctype="multipart/form-data" novalidate class="recipe-form">
+    <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="Title"></label>
+        <input asp-for="Title" class="form-input" placeholder="e.g. Quinoa Power Bowl" />
+        <span asp-validation-for="Title" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Ingredients"></label>
+        <textarea asp-for="Ingredients" class="form-input" rows="3" placeholder="List the ingredients"></textarea>
+        <span asp-validation-for="Ingredients" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Description"></label>
+        <textarea asp-for="Description" class="form-input" rows="7" placeholder="Describe the making process"></textarea>
+        <span asp-validation-for="Description" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="VideoLink"></label>
+        <input asp-for="VideoLink" class="form-input" placeholder="https://www.youtube.com/..." />
+        <span asp-validation-for="VideoLink" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Photo"></label>
+        @if (!string.IsNullOrEmpty(Model.ExistingImagePath))
+        {
+            <div class="current-photo">
+                <img src="@Model.ExistingImagePath" alt="Current photo" />
+                <span>Current photo (upload a new one to replace it)</span>
+            </div>
+        }
+        <input asp-for="Photo" type="file" accept=".jpg,.jpeg,.png,.webp" class="form-input file" />
+        <span asp-validation-for="Photo" class="field-error"></span>
+    </div>
+
+    <input type="hidden" asp-for="ExistingImagePath" />
+
+    <div class="form-actions">
+        <button type="submit" class="btn-yellow">@submitText</button>
+        <a asp-controller="Home" asp-action="Index" class="btn-link">Cancel</a>
+    </div>
+</form>

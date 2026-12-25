@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\helpers\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:helpers\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\data\\recipequeryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:data\\recipequeryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\models\\recipeviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:models\\recipeviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\models\\recipelike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:models\\recipelike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\validation\\mustbetrueattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:validation\\mustbetrueattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|c:\\users\\dato\\desktop\\asp.net mvc\\recipeauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C38313D-B674-42BA-C9D3-4D108D80B171}|RecipeAuth.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:09:55.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:09:01.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:08:20.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClaimsExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Helpers\\ClaimsExtensions.cs",
+              "RelativeDocumentMoniker": "Helpers\\ClaimsExtensions.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Helpers\\ClaimsExtensions.cs",
+              "RelativeToolTip": "Helpers\\ClaimsExtensions.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:08:06.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:07:57.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-21T08:54:30.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecipeQueryExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Data\\RecipeQueryExtensions.cs",
+              "RelativeDocumentMoniker": "Data\\RecipeQueryExtensions.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Data\\RecipeQueryExtensions.cs",
+              "RelativeToolTip": "Data\\RecipeQueryExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:11:58.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:12:06.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:12:15.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:07:50.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RecipeViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\RecipeViewModels.cs",
+              "RelativeDocumentMoniker": "Models\\RecipeViewModels.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\RecipeViewModels.cs",
+              "RelativeToolTip": "Models\\RecipeViewModels.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:07:35.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RecipeLike.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\RecipeLike.cs",
+              "RelativeDocumentMoniker": "Models\\RecipeLike.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\RecipeLike.cs",
+              "RelativeToolTip": "Models\\RecipeLike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:07:18.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\Recipe.cs",
+              "RelativeDocumentMoniker": "Models\\Recipe.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\Recipe.cs",
+              "RelativeToolTip": "Models\\Recipe.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:07:15.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:07:09.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MustBeTrueAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Validation\\MustBeTrueAttribute.cs",
+              "RelativeDocumentMoniker": "Validation\\MustBeTrueAttribute.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Validation\\MustBeTrueAttribute.cs",
+              "RelativeToolTip": "Validation\\MustBeTrueAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T09:06:56.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T08:59:39.585Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

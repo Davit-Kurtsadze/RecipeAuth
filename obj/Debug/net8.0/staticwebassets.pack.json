@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\wwwroot\\images\\recipes\\garden-salad.jpg",
+      "PackagePath": "staticwebassets\\images\\recipes\\garden-salad.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\wwwroot\\images\\recipes\\lentil-avocado-salad.jpg",
+      "PackagePath": "staticwebassets\\images\\recipes\\lentil-avocado-salad.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\wwwroot\\images\\recipes\\quinoa-bowl.jpg",
+      "PackagePath": "staticwebassets\\images\\recipes\\quinoa-bowl.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Dato\\Desktop\\ASP.NET MVC\\RecipeAuth\\wwwroot\\uploads\\.gitkeep",
+      "PackagePath": "staticwebassets\\uploads\\.gitkeep"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RecipeAuth.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RecipeAuth.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.RecipeAuth.props",
+      "PackagePath": "build\\RecipeAuth.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.RecipeAuth.props",
+      "PackagePath": "buildMultiTargeting\\RecipeAuth.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.RecipeAuth.props",
+      "PackagePath": "buildTransitive\\RecipeAuth.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

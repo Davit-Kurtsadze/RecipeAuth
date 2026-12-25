@@ -1,0 +1,81 @@
+@model RecipeDetailsViewModel
+@{
+    ViewData["Title"] = Model.Title;
+    var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}";
+}
+
+<div class="details-top">
+    <div class="author">
+        <svg class="icon icon-avatar" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="12" cy="9.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M5.5 19c1.2-3 3.7-4.5 6.5-4.5s5.3 1.5 6.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+        <div>
+            <div class="author-name">@Model.AuthorName</div>
+            <div class="author-meta">@Model.AuthorRecipeCount Recipes</div>
+        </div>
+    </div>
+
+    <div class="recipe-card__actions">
+        <form asp-controller="Recipes" asp-action="ToggleLike" asp-route-id="@Model.Id" method="post" class="inline-form">
+            <input type="hidden" name="returnUrl" value="@returnUrl" />
+            <button type="submit" class="action-btn @(Model.LikedByMe ? "is-active" : "")">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.8a4.3 4.3 0 0 1 7.5 2.7c0 5.4-7.5 10-7.5 10z" /></svg>
+                Like Recipe <span class="count">(@Model.LikeCount)</span>
+            </button>
+        </form>
+
+        <form asp-controller="Recipes" asp-action="ToggleBookmark" asp-route-id="@Model.Id" method="post" class="inline-form">
+            <input type="hidden" name="returnUrl" value="@returnUrl" />
+            <button type="submit" class="action-btn @(Model.BookmarkedByMe ? "is-active" : "")">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16.5L12 16.7l-5.5 3.8z" /></svg>
+                Bookmark Recipe
+            </button>
+        </form>
+
+        @if (Model.IsOwner)
+        {
+            <a asp-controller="Recipes" asp-action="Edit" asp-route-id="@Model.Id" class="action-btn manage">Edit</a>
+        }
+    </div>
+</div>
+
+<h1 class="page-heading center yellow">@Model.Title</h1>
+<hr class="rule" />
+
+<div class="details-photo">
+    @if (!string.IsNullOrEmpty(Model.ImagePath))
+    {
+        <img src="@Model.ImagePath" alt="@Model.Title" />
+    }
+    else
+    {
+        <div class="photo-placeholder large">Photo</div>
+    }
+</div>
+
+<h2 class="making-process">Making Process:</h2>
+
+<dl class="details-list">
+    <dt>Ingredients:</dt>
+    <dd class="pre-line">@Model.Ingredients</dd>
+
+    <dt>Description:</dt>
+    <dd class="pre-line small">@Model.Description</dd>
+
+    @if (!string.IsNullOrWhiteSpace(Model.VideoLink))
+    {
+        <dt>Video Link:</dt>
+        <dd>
+            @if (TextHelper.IsSafeWebLink(Model.VideoLink))
+            {
+                <a href="@Model.VideoLink" target="_blank" rel="noopener noreferrer" class="video-link">@Model.VideoLink</a>
+            }
+            else
+            {
+                @Model.VideoLink
+            }
+        </dd>
+    }
+</dl>

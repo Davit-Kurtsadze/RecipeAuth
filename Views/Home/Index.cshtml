@@ -1,0 +1,9 @@
+@model PagedResult<RecipeCardViewModel>
+@{
+    ViewData["Title"] = "Home";
+}
+
+<h1 class="page-heading left">Have A Safe Diet !!!</h1>
+<hr class="rule" />
+
+<partial name="_RecipeList" model="Model" />
